@@ -1,7 +1,5 @@
 # Definition of Done (DoD) — História de Usuário
 
-# DoD
-
 Uma história será considerada **Done** quando todos os critérios abaixo forem atendidos:
 
 - [ ] **Implementação concluída:** todas as funcionalidades previstas na história foram desenvolvidas.
