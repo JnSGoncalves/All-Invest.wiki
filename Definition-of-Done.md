@@ -9,7 +9,7 @@ Uma história será considerada **Done** quando todos os critérios abaixo forem
 - [ ] **Código revisado:** o código passou por revisão de outro membro da equipe (Code Review).
 - [ ] **Padrões de código:** a implementação segue os padrões e boas práticas definidos pelo projeto.
 - [ ] **Integração concluída:** as alterações foram integradas à branch principal/de desenvolvimento sem conflitos.
-- [ ] **Validação pelo responsável:** a funcionalidade foi validada pelo Product Owner ou responsável pela história.
+- [ ] **Validação secundária:** a funcionalidade foi validada por outro colaborador.
 - [ ] **Pronta para entrega:** a funcionalidade está em condições de ser utilizada pelo usuário final.
 
 ## Resultado
